@@ -1,0 +1,2350 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Chauhan Sweets and Bakery Restaurant - Best vegetarian North Indian restaurant in Fatehpur UP. Sweets, Bakery, Chaap, Paneer, Dosa. Call 075187 60454"
+    />
+    <meta
+      name="keywords"
+      content="Best Restaurant in Fatehpur, North Indian Restaurant Fatehpur, Vegetarian Restaurant Near Me, Sweets Shop in Fatehpur, Bakery Fatehpur, Chauhan Sweets Fatehpur"
+    />
+    <title>Chauhan Sweets &amp; Bakery – Best Restaurant in Fatehpur, UP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Mukta:wght@300;400;500;600;700&family=Kalam:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --cr: #9b1c1c;
+        --ma: #6b1010;
+        --go: #c89d3c;
+        --gl: #e8c96a;
+        --cr2: #f2e8d0;
+        --cr1: #fbf5eb;
+        --br: #5c3a1e;
+        --td: #1a0a00;
+        --tm: #4a2c10;
+        --tl: #8b6040;
+        --wh: #ffffff;
+        --bg: #rgba(200, 157, 60, 0.4);
+        --fn1: "Playfair Display", Georgia, serif;
+        --fn2: "Mukta", sans-serif;
+        --fn3: "Kalam", cursive;
+        --tr: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        --r1: 8px;
+        --r2: 16px;
+        --r3: 24px;
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: var(--fn2);
+        background: var(--cr1);
+        color: var(--td);
+        overflow-x: hidden;
+        line-height: 1.7;
+      }
+      img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+      ul {
+        list-style: none;
+      }
+      .con {
+        width: 100%;
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      .sp {
+        padding: 80px 0;
+      }
+      .div {
+        width: 80px;
+        height: 3px;
+        background: linear-gradient(90deg, var(--go), var(--cr));
+        margin: 14px auto 28px;
+        border-radius: 4px;
+      }
+      .div.l {
+        margin-left: 0;
+      }
+      .st {
+        font-family: var(--fn1);
+        font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+        font-weight: 700;
+        color: var(--ma);
+        text-align: center;
+        line-height: 1.25;
+      }
+      .ss {
+        text-align: center;
+        color: var(--tl);
+        font-size: 1.05rem;
+        max-width: 560px;
+        margin: 0 auto;
+      }
+
+      /* LANGUAGE */
+      [data-lang="hi"] {
+        display: none;
+      }
+      [data-lang="en"] {
+        display: block;
+      }
+      span[data-lang="en"] {
+        display: inline;
+      }
+      span[data-lang="hi"] {
+        display: none;
+      }
+      body.lh [data-lang="en"] {
+        display: none;
+      }
+      body.lh span[data-lang="en"] {
+        display: none;
+      }
+      body.lh [data-lang="hi"] {
+        display: block;
+      }
+      body.lh span[data-lang="hi"] {
+        display: inline;
+      }
+
+      /* NAVBAR */
+      #nb {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+        background: rgba(27, 5, 0, 0.97);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid rgba(200, 157, 60, 0.25);
+        transition: var(--tr);
+      }
+      #nb.sc {
+        box-shadow: 0 4px 32px rgba(0, 0, 0, 0.4);
+      }
+      .ni {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 68px;
+        gap: 12px;
+      }
+      .nl {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-shrink: 0;
+      }
+      .li {
+        width: 44px;
+        height: 44px;
+        background: linear-gradient(135deg, var(--cr), var(--go));
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: var(--fn1);
+        font-size: 1.3rem;
+        font-weight: 900;
+        color: #fff;
+        border: 2px solid var(--gl);
+        flex-shrink: 0;
+      }
+      .lt {
+        display: flex;
+        flex-direction: column;
+        line-height: 1.1;
+      }
+      .ln {
+        font-family: var(--fn1);
+        font-size: clamp(0.75rem, 2.2vw, 0.95rem);
+        color: var(--gl);
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      .lg {
+        font-size: 0.62rem;
+        color: rgba(255, 255, 255, 0.5);
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+      .na {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+      }
+      .na a {
+        font-size: 0.88rem;
+        font-weight: 500;
+        color: rgba(255, 255, 255, 0.82);
+        padding: 6px 12px;
+        border-radius: 6px;
+        transition: var(--tr);
+      }
+      .na a:hover {
+        color: var(--gl);
+        background: rgba(200, 157, 60, 0.12);
+      }
+      .lto {
+        display: flex;
+        align-items: center;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(200, 157, 60, 0.35);
+        border-radius: 30px;
+        overflow: hidden;
+        flex-shrink: 0;
+      }
+      .lb {
+        padding: 5px 13px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: rgba(255, 255, 255, 0.65);
+        cursor: pointer;
+        border: none;
+        background: none;
+        transition: var(--tr);
+        font-family: var(--fn2);
+      }
+      .lb.ac {
+        background: linear-gradient(135deg, var(--cr), var(--ma));
+        color: var(--gl);
+        border-radius: 30px;
+      }
+      .lb:hover:not(.ac) {
+        color: var(--gl);
+      }
+      .hb {
+        display: none;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+        padding: 6px;
+        border: none;
+        background: none;
+      }
+      .hb span {
+        display: block;
+        width: 24px;
+        height: 2px;
+        background: var(--gl);
+        border-radius: 2px;
+        transition: var(--tr);
+      }
+      .hb.op span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+      }
+      .hb.op span:nth-child(2) {
+        opacity: 0;
+        transform: scaleX(0);
+      }
+      .hb.op span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+      }
+      .mn {
+        display: none;
+        flex-direction: column;
+        background: rgba(27, 5, 0, 0.98);
+        border-top: 1px solid rgba(200, 157, 60, 0.2);
+        padding: 16px 20px 24px;
+        gap: 4px;
+      }
+      .mn.op {
+        display: flex;
+        animation: sd 0.3s ease;
+      }
+      .mn a {
+        color: rgba(255, 255, 255, 0.82);
+        font-size: 1rem;
+        font-weight: 500;
+        padding: 10px 14px;
+        border-radius: 8px;
+        transition: var(--tr);
+      }
+      .mn a:hover {
+        color: var(--gl);
+        background: rgba(200, 157, 60, 0.1);
+      }
+      @keyframes sd {
+        from {
+          opacity: 0;
+          transform: translateY(-10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* HERO */
+      #hm {
+        position: relative;
+        min-height: 100svh;
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+        padding-top: 68px;
+      }
+      .hbg {
+        position: absolute;
+        inset: 0;
+        background-image: url("https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=1600&q=80");
+        background-size: cover;
+        background-position: center 30%;
+        filter: brightness(0.32);
+        transform: scale(1.05);
+        animation: hz 18s ease-in-out infinite alternate;
+      }
+      @keyframes hz {
+        from {
+          transform: scale(1.05);
+        }
+        to {
+          transform: scale(1.12);
+        }
+      }
+      .hov {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          135deg,
+          rgba(107, 16, 16, 0.72) 0%,
+          rgba(27, 5, 0, 0.55) 40%,
+          rgba(92, 58, 30, 0.45) 100%
+        );
+      }
+      .hor {
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: linear-gradient(
+          90deg,
+          var(--ma),
+          var(--go),
+          var(--cr),
+          var(--go),
+          var(--ma)
+        );
+        z-index: 3;
+      }
+      .hc {
+        position: relative;
+        z-index: 2;
+        max-width: 740px;
+        padding: 60px 20px;
+        animation: fu 0.9s ease both;
+      }
+      @keyframes fu {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .hbd {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: rgba(200, 157, 60, 0.18);
+        border: 1px solid rgba(200, 157, 60, 0.5);
+        border-radius: 30px;
+        padding: 6px 16px;
+        font-size: 0.82rem;
+        font-weight: 600;
+        color: var(--gl);
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        margin-bottom: 22px;
+      }
+      .ht {
+        font-family: var(--fn1);
+        font-size: clamp(2.2rem, 6vw, 4.2rem);
+        color: #fff;
+        line-height: 1.15;
+        font-weight: 900;
+        margin-bottom: 10px;
+        text-shadow: 0 2px 20px rgba(0, 0, 0, 0.4);
+      }
+      .ht .ac {
+        color: var(--gl);
+        display: block;
+      }
+      .hsn {
+        font-family: var(--fn3);
+        font-size: clamp(1.4rem, 3.5vw, 2rem);
+        color: var(--gl);
+        margin-bottom: 18px;
+      }
+      .hd {
+        font-size: clamp(0.95rem, 2vw, 1.12rem);
+        color: rgba(255, 255, 255, 0.82);
+        max-width: 520px;
+        margin-bottom: 36px;
+        line-height: 1.8;
+      }
+      .hca {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 13px 26px;
+        border-radius: var(--r1);
+        font-family: var(--fn2);
+        font-size: 0.95rem;
+        font-weight: 600;
+        cursor: pointer;
+        border: none;
+        transition: var(--tr);
+        white-space: nowrap;
+      }
+      .bp {
+        background: linear-gradient(135deg, var(--cr), var(--ma));
+        color: #fff;
+        box-shadow: 0 4px 20px rgba(155, 28, 28, 0.4);
+      }
+      .bp:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 28px rgba(155, 28, 28, 0.5);
+      }
+      .bw {
+        background: linear-gradient(135deg, #25d366, #128c7e);
+        color: #fff;
+        box-shadow: 0 4px 20px rgba(37, 211, 102, 0.3);
+      }
+      .bw:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 28px rgba(37, 211, 102, 0.45);
+      }
+      .bo {
+        background: transparent;
+        border: 1.5px solid rgba(255, 255, 255, 0.55);
+        color: #fff;
+      }
+      .bo:hover {
+        background: rgba(255, 255, 255, 0.1);
+        border-color: var(--gl);
+        color: var(--gl);
+        transform: translateY(-2px);
+      }
+      .hsc {
+        position: absolute;
+        bottom: 28px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+        color: rgba(255, 255, 255, 0.5);
+        font-size: 0.72rem;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        animation: bc 2s ease infinite;
+        z-index: 2;
+      }
+      .hsc::after {
+        content: "";
+        display: block;
+        width: 1px;
+        height: 40px;
+        background: linear-gradient(
+          to bottom,
+          rgba(255, 255, 255, 0.5),
+          transparent
+        );
+      }
+      @keyframes bc {
+        0%,
+        100% {
+          transform: translateX(-50%) translateY(0);
+        }
+        50% {
+          transform: translateX(-50%) translateY(6px);
+        }
+      }
+
+      /* INFO BAR */
+      .ib {
+        background: linear-gradient(90deg, var(--ma), var(--br), var(--ma));
+        padding: 10px 20px;
+      }
+      .ibi {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px 32px;
+        font-size: 0.82rem;
+        color: rgba(255, 255, 255, 0.85);
+        font-weight: 500;
+      }
+      .ip {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      /* ABOUT */
+      #ab {
+        background: var(--cr1);
+      }
+      .ag {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+      }
+      .aiw {
+        position: relative;
+      }
+      .aiw img {
+        width: 100%;
+        border-radius: var(--r3);
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18);
+        aspect-ratio: 4/3;
+        object-fit: cover;
+      }
+      .abf {
+        position: absolute;
+        bottom: -18px;
+        right: -18px;
+        background: linear-gradient(135deg, var(--cr), var(--ma));
+        color: #fff;
+        padding: 18px 22px;
+        border-radius: var(--r2);
+        text-align: center;
+        box-shadow: 0 8px 30px rgba(155, 28, 28, 0.35);
+        border: 2px solid rgba(200, 157, 60, 0.4);
+      }
+      .abf .nm {
+        font-family: var(--fn1);
+        font-size: 2rem;
+        font-weight: 900;
+        color: var(--gl);
+        display: block;
+        line-height: 1;
+      }
+      .abf .lb2 {
+        font-size: 0.72rem;
+        opacity: 0.85;
+      }
+      .aco {
+        padding-left: 10px;
+      }
+      .aco .st {
+        text-align: left;
+      }
+      .aco p {
+        color: var(--tm);
+        margin-bottom: 16px;
+        font-size: 1.02rem;
+      }
+      .tgs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 22px;
+      }
+      .tg {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: var(--cr2);
+        border: 1px solid rgba(200, 157, 60, 0.4);
+        color: var(--br);
+        padding: 6px 14px;
+        border-radius: 30px;
+        font-size: 0.82rem;
+        font-weight: 600;
+      }
+
+      /* MENU */
+      #mu {
+        background: linear-gradient(180deg, #f7edd8 0%, var(--cr1) 100%);
+      }
+      .mg {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 24px;
+        margin-top: 48px;
+      }
+      .mc {
+        background: #fff;
+        border-radius: var(--r3);
+        overflow: hidden;
+        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+        border: 1px solid rgba(200, 157, 60, 0.15);
+        transition: var(--tr);
+      }
+      .mc:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 16px 48px rgba(155, 28, 28, 0.14);
+        border-color: rgba(200, 157, 60, 0.4);
+      }
+      .mci {
+        position: relative;
+        height: 190px;
+        overflow: hidden;
+      }
+      .mci img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+      }
+      .mc:hover .mci img {
+        transform: scale(1.07);
+      }
+      .mcl {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        background: linear-gradient(135deg, var(--cr), var(--ma));
+        color: #fff;
+        font-size: 0.72rem;
+        font-weight: 700;
+        padding: 4px 10px;
+        border-radius: 20px;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+      }
+      .mcv {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        width: 26px;
+        height: 26px;
+        background: #fff;
+        border: 2px solid #2e7d32;
+        border-radius: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .mcv::after {
+        content: "";
+        width: 10px;
+        height: 10px;
+        background: #2e7d32;
+        border-radius: 50%;
+      }
+      .mcb {
+        padding: 18px 20px 22px;
+      }
+      .mcb h3 {
+        font-family: var(--fn1);
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: var(--ma);
+        margin-bottom: 6px;
+      }
+      .mcb p {
+        color: var(--tl);
+        font-size: 0.9rem;
+        line-height: 1.6;
+      }
+
+      /* GALLERY */
+      #ga {
+        background: var(--cr2);
+      }
+      .gn {
+        text-align: center;
+        font-size: 0.78rem;
+        color: var(--tl);
+        margin-top: 10px;
+        font-style: italic;
+      }
+      .gg {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+        margin-top: 40px;
+      }
+      .gi {
+        overflow: hidden;
+        border-radius: var(--r2);
+        position: relative;
+        cursor: pointer;
+        background: var(--br);
+      }
+      .gi img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        transition:
+          transform 0.5s ease,
+          filter 0.3s ease;
+      }
+      .gi:hover img {
+        transform: scale(1.08);
+        filter: brightness(0.75);
+      }
+      .gi:nth-child(1) {
+        grid-column: span 2;
+      }
+      .gi:nth-child(1) img {
+        height: 320px;
+      }
+      .gi:nth-child(5) {
+        grid-column: span 2;
+      }
+      .gi:nth-child(5) img {
+        height: 260px;
+      }
+      .gov {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          to top,
+          rgba(107, 16, 16, 0.7),
+          transparent
+        );
+        opacity: 0;
+        transition: opacity 0.35s ease;
+        display: flex;
+        align-items: flex-end;
+        padding: 18px;
+      }
+      .gi:hover .gov {
+        opacity: 1;
+      }
+      .gov span {
+        color: #fff;
+        font-size: 0.85rem;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+      }
+
+      /* WHY CHOOSE US */
+      #wh {
+        background: linear-gradient(135deg, var(--ma) 0%, #3a0a0a 100%);
+      }
+      #wh .st {
+        color: var(--gl);
+      }
+      #wh .ss {
+        color: rgba(255, 255, 255, 0.65);
+      }
+      #wh .div {
+        background: linear-gradient(90deg, var(--gl), var(--cr));
+      }
+      .wg {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+        gap: 24px;
+        margin-top: 48px;
+      }
+      .wc {
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(200, 157, 60, 0.2);
+        border-radius: var(--r3);
+        padding: 30px 26px;
+        transition: var(--tr);
+        text-align: center;
+      }
+      .wc:hover {
+        background: rgba(255, 255, 255, 0.1);
+        border-color: rgba(200, 157, 60, 0.45);
+        transform: translateY(-4px);
+      }
+      .wi {
+        width: 64px;
+        height: 64px;
+        background: linear-gradient(
+          135deg,
+          rgba(200, 157, 60, 0.25),
+          rgba(155, 28, 28, 0.2)
+        );
+        border: 1.5px solid rgba(200, 157, 60, 0.35);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.7rem;
+        margin: 0 auto 18px;
+      }
+      .wc h3 {
+        font-family: var(--fn1);
+        font-size: 1.15rem;
+        font-weight: 700;
+        color: var(--gl);
+        margin-bottom: 8px;
+      }
+      .wc p {
+        font-size: 0.9rem;
+        color: rgba(255, 255, 255, 0.68);
+        line-height: 1.7;
+      }
+
+      /* SPECIAL / BIRTHDAY */
+      #sp {
+        background: var(--cr1);
+        position: relative;
+        overflow: hidden;
+      }
+      #sp::before {
+        content: "";
+        position: absolute;
+        top: -60px;
+        right: -60px;
+        width: 300px;
+        height: 300px;
+        background: radial-gradient(
+          circle,
+          rgba(200, 157, 60, 0.12),
+          transparent 70%
+        );
+        border-radius: 50%;
+      }
+      .spi {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+      }
+      .spim img {
+        width: 100%;
+        border-radius: var(--r3);
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+        aspect-ratio: 4/3;
+        object-fit: cover;
+      }
+      .spc .st {
+        text-align: left;
+      }
+      .spc .div {
+        margin-left: 0;
+      }
+      .spc p {
+        color: var(--tm);
+        margin-bottom: 16px;
+        font-size: 1.02rem;
+      }
+      .sff {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin: 24px 0 32px;
+      }
+      .sf {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+      }
+      .sf .ck {
+        width: 22px;
+        height: 22px;
+        background: linear-gradient(135deg, var(--cr), var(--ma));
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.65rem;
+        color: #fff;
+        flex-shrink: 0;
+        margin-top: 2px;
+      }
+      .sf p {
+        color: var(--tm);
+        font-size: 0.95rem;
+        margin: 0;
+        line-height: 1.5;
+      }
+
+      /* CONTACT */
+      #co {
+        background: linear-gradient(180deg, var(--cr1) 0%, #edd9b4 100%);
+      }
+      .cgr {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 48px;
+        margin-top: 48px;
+      }
+      .ci,
+      .cf {
+        background: #fff;
+        border-radius: var(--r3);
+        padding: 36px 32px;
+        box-shadow: 0 8px 40px rgba(0, 0, 0, 0.07);
+        border: 1px solid rgba(200, 157, 60, 0.4);
+      }
+      .ci h3,
+      .cf h3 {
+        font-family: var(--fn1);
+        font-size: 1.4rem;
+        font-weight: 700;
+        color: var(--ma);
+        margin-bottom: 24px;
+      }
+      .iin {
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+        margin-bottom: 20px;
+      }
+      .iico {
+        width: 40px;
+        height: 40px;
+        background: linear-gradient(135deg, var(--cr), var(--ma));
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.05rem;
+        color: #fff;
+        flex-shrink: 0;
+      }
+      .iit strong {
+        display: block;
+        font-weight: 600;
+        color: var(--td);
+        font-size: 0.9rem;
+      }
+      .iit span {
+        color: var(--tl);
+        font-size: 0.88rem;
+      }
+      .cbs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 28px;
+      }
+      .cbs .btn {
+        flex: 1;
+        justify-content: center;
+        min-width: 120px;
+      }
+      .fg {
+        margin-bottom: 18px;
+      }
+      .fg label {
+        display: block;
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: var(--tm);
+        margin-bottom: 6px;
+      }
+      .fg input,
+      .fg textarea {
+        width: 100%;
+        padding: 11px 16px;
+        border: 1.5px solid rgba(200, 157, 60, 0.3);
+        border-radius: var(--r1);
+        font-family: var(--fn2);
+        font-size: 0.95rem;
+        color: var(--td);
+        background: var(--cr1);
+        transition: border-color 0.25s;
+        outline: none;
+      }
+      .fg input:focus,
+      .fg textarea:focus {
+        border-color: var(--cr);
+        background: #fff;
+      }
+      .fg textarea {
+        resize: vertical;
+        min-height: 110px;
+      }
+      .fs {
+        display: none;
+        text-align: center;
+        padding: 18px;
+        background: #e8f5e9;
+        border: 1px solid #81c784;
+        border-radius: var(--r1);
+        color: #2e7d32;
+        font-weight: 600;
+        margin-top: 12px;
+      }
+
+      /* MAP */
+      .ms {
+        padding: 0 0 60px;
+      }
+      .mw {
+        border-radius: var(--r3);
+        overflow: hidden;
+        box-shadow: 0 8px 40px rgba(0, 0, 0, 0.12);
+        border: 2px solid rgba(200, 157, 60, 0.4);
+        height: 360px;
+      }
+      .mw iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+        display: block;
+      }
+
+      /* FLOATING WA */
+      .fwa {
+        position: fixed;
+        bottom: 28px;
+        right: 24px;
+        z-index: 999;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 60px;
+        height: 60px;
+        background: linear-gradient(135deg, #25d366, #128c7e);
+        border-radius: 50%;
+        box-shadow: 0 6px 28px rgba(37, 211, 102, 0.45);
+        text-decoration: none;
+        transition: var(--tr);
+        animation: pwa 3s ease infinite;
+      }
+      .fwa:hover {
+        transform: scale(1.1);
+        box-shadow: 0 10px 36px rgba(37, 211, 102, 0.6);
+      }
+      .fwa svg {
+        width: 30px;
+        height: 30px;
+        fill: #fff;
+      }
+      @keyframes pwa {
+        0%,
+        100% {
+          box-shadow: 0 6px 28px rgba(37, 211, 102, 0.45);
+        }
+        50% {
+          box-shadow:
+            0 6px 40px rgba(37, 211, 102, 0.7),
+            0 0 0 8px rgba(37, 211, 102, 0.12);
+        }
+      }
+
+      /* FOOTER */
+      footer {
+        background: linear-gradient(135deg, #1a0a00, #2a0808);
+        color: rgba(255, 255, 255, 0.65);
+        padding: 56px 0 28px;
+        border-top: 1px solid rgba(200, 157, 60, 0.25);
+      }
+      .fgr {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1fr;
+        gap: 40px;
+        margin-bottom: 48px;
+      }
+      .fb .fn {
+        font-family: var(--fn1);
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: var(--gl);
+        display: block;
+        margin-bottom: 6px;
+      }
+      .fb p {
+        font-size: 0.88rem;
+        line-height: 1.8;
+        margin-top: 10px;
+        max-width: 280px;
+      }
+      .fb .sk {
+        margin-top: 16px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .kw {
+        font-size: 0.72rem;
+        background: rgba(200, 157, 60, 0.1);
+        border: 1px solid rgba(200, 157, 60, 0.2);
+        color: rgba(255, 255, 255, 0.5);
+        padding: 3px 10px;
+        border-radius: 20px;
+      }
+      .fc h4 {
+        font-family: var(--fn1);
+        font-size: 1.05rem;
+        font-weight: 700;
+        color: var(--gl);
+        margin-bottom: 18px;
+      }
+      .fc ul li {
+        margin-bottom: 10px;
+        font-size: 0.88rem;
+      }
+      .fc ul li a {
+        color: rgba(255, 255, 255, 0.6);
+        transition: color 0.25s;
+      }
+      .fc ul li a:hover {
+        color: var(--gl);
+      }
+      .fc ul li span {
+        color: rgba(255, 255, 255, 0.6);
+      }
+      .fb2 {
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        padding-top: 22px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+      }
+      .fb2 p {
+        font-size: 0.8rem;
+      }
+      .rb {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        background: rgba(200, 157, 60, 0.12);
+        border: 1px solid rgba(200, 157, 60, 0.25);
+        border-radius: 20px;
+        padding: 5px 14px;
+        font-size: 0.82rem;
+        color: var(--gl);
+        font-weight: 600;
+      }
+
+      /* REVEAL */
+      .rv {
+        opacity: 0;
+        transform: translateY(28px);
+        transition:
+          opacity 0.7s ease,
+          transform 0.7s ease;
+      }
+      .rv.vs {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      .d1 {
+        transition-delay: 0.1s;
+      }
+      .d2 {
+        transition-delay: 0.2s;
+      }
+      .d3 {
+        transition-delay: 0.3s;
+      }
+
+      /* RESPONSIVE */
+      @media (max-width: 900px) {
+        .na {
+          display: none;
+        }
+        .hb {
+          display: flex;
+        }
+        .ag {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+        .aiw {
+          max-width: 480px;
+          margin: 0 auto;
+        }
+        .abf {
+          bottom: -14px;
+          right: -8px;
+        }
+        .aco {
+          padding-left: 0;
+        }
+        .spi {
+          grid-template-columns: 1fr;
+          gap: 36px;
+        }
+        .spim {
+          order: -1;
+          max-width: 480px;
+          margin: 0 auto;
+        }
+        .cgr {
+          grid-template-columns: 1fr;
+        }
+        .fgr {
+          grid-template-columns: 1fr 1fr;
+        }
+        .gg {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .gi:nth-child(1) {
+          grid-column: span 2;
+        }
+        .gi:nth-child(1) img {
+          height: 240px;
+        }
+        .gi:nth-child(5) {
+          grid-column: span 1;
+        }
+        .gi:nth-child(5) img {
+          height: 220px;
+        }
+      }
+      @media (max-width: 600px) {
+        .sp {
+          padding: 56px 0;
+        }
+        .hca {
+          flex-direction: column;
+        }
+        .hca .btn {
+          width: 100%;
+          justify-content: center;
+        }
+        .gg {
+          grid-template-columns: 1fr;
+          gap: 12px;
+        }
+        .gi:nth-child(1),
+        .gi:nth-child(5) {
+          grid-column: span 1;
+        }
+        .gi img {
+          height: 200px !important;
+        }
+        .fgr {
+          grid-template-columns: 1fr;
+        }
+        .fb2 {
+          flex-direction: column;
+          text-align: center;
+        }
+        .wg {
+          grid-template-columns: 1fr;
+        }
+        .cbs .btn {
+          flex: unset;
+          width: 100%;
+        }
+        .abf {
+          position: static;
+          margin: 20px auto 0;
+          display: inline-flex;
+          gap: 10px;
+          align-items: center;
+          width: fit-content;
+        }
+        .mw {
+          height: 260px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- FLOATING WHATSAPP -->
+    <a
+      href="https://wa.me/917518760454"
+      target="_blank"
+      class="fwa"
+      aria-label="WhatsApp"
+    >
+      <svg viewBox="0 0 24 24">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+        />
+      </svg>
+    </a>
+
+    <!-- NAVBAR -->
+    <nav id="nb">
+      <div class="con">
+        <div class="ni">
+          <a href="#hm" class="nl">
+            <div class="li">C</div>
+            <div class="lt">
+              <span class="ln">Chauhan Sweets &amp; Bakery</span>
+              <span class="lg"
+                >Restaurant &amp; Sweet Shop &middot; Fatehpur</span
+              >
+            </div>
+          </a>
+          <ul class="na">
+            <li>
+              <a href="#hm"
+                ><span data-lang="en">Home</span
+                ><span data-lang="hi">होम</span></a
+              >
+            </li>
+            <li>
+              <a href="#mu"
+                ><span data-lang="en">Menu</span
+                ><span data-lang="hi">मेन्यू</span></a
+              >
+            </li>
+            <li>
+              <a href="#ga"
+                ><span data-lang="en">Gallery</span
+                ><span data-lang="hi">गैलरी</span></a
+              >
+            </li>
+            <li>
+              <a href="#ab"
+                ><span data-lang="en">About</span
+                ><span data-lang="hi">हमारे बारे में</span></a
+              >
+            </li>
+            <li>
+              <a href="#co"
+                ><span data-lang="en">Contact</span
+                ><span data-lang="hi">संपर्क</span></a
+              >
+            </li>
+          </ul>
+          <div style="display: flex; align-items: center; gap: 12px">
+            <div class="lto">
+              <button class="lb ac" id="bEN" onclick="setLang('en')">EN</button>
+              <button class="lb" id="bHI" onclick="setLang('hi')">हिंदी</button>
+            </div>
+            <button
+              class="hb"
+              id="hbtn"
+              onclick="toggleNav()"
+              aria-label="Menu"
+            >
+              <span></span><span></span><span></span>
+            </button>
+          </div>
+        </div>
+        <div class="mn" id="mnav">
+          <a href="#hm" onclick="closeNav()"
+            ><span data-lang="en">Home</span><span data-lang="hi">होम</span></a
+          >
+          <a href="#mu" onclick="closeNav()"
+            ><span data-lang="en">Menu</span
+            ><span data-lang="hi">मेन्यू</span></a
+          >
+          <a href="#ga" onclick="closeNav()"
+            ><span data-lang="en">Gallery</span
+            ><span data-lang="hi">गैलरी</span></a
+          >
+          <a href="#ab" onclick="closeNav()"
+            ><span data-lang="en">About</span
+            ><span data-lang="hi">हमारे बारे में</span></a
+          >
+          <a href="#co" onclick="closeNav()"
+            ><span data-lang="en">Contact</span
+            ><span data-lang="hi">संपर्क</span></a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hm">
+      <div class="hor"></div>
+      <div class="hbg"></div>
+      <div class="hov"></div>
+      <div class="con">
+        <div class="hc">
+          <!-- English -->
+          <div data-lang="en">
+            <div class="hbd">
+              &#11088; 4.1 Rating &middot; 168+ Google Reviews
+            </div>
+            <h1 class="ht">
+              Authentic Flavours,<span class="ac">Pure Vegetarian Joy</span>
+            </h1>
+            <p class="hsn">Chauhan Sweets &amp; Bakery</p>
+            <p class="hd">
+              Experience the warmth of home-style North Indian cooking in the
+              heart of Fatehpur. Fresh, hygienic, and lovingly prepared &mdash;
+              every day, for every family.
+            </p>
+            <div class="hca">
+              <a href="tel:07518760454" class="btn bp">&#128222; Call Now</a>
+              <a
+                href="https://wa.me/917518760454"
+                target="_blank"
+                class="btn bw"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#fff">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                  />
+                </svg>
+                WhatsApp
+              </a>
+              <a
+                href="https://maps.app.goo.gl/fj8vXPGfZT7noVVi6"
+                target="_blank"
+                class="btn bo"
+                >&#128205; Get Directions</a
+              >
+            </div>
+          </div>
+          <!-- Hindi -->
+          <div data-lang="hi">
+            <div class="hbd">&#11088; 4.1 रेटिंग &middot; 168+ गूगल रिव्यू</div>
+            <h1 class="ht">
+              असली स्वाद,<span class="ac">शुद्ध शाकाहारी खाना</span>
+            </h1>
+            <p class="hsn">चौहान स्वीट्स एंड बेकरी</p>
+            <p class="hd">
+              फतेहपुर के दिल में घर जैसा नॉर्थ इंडियन खाने का अनुभव लें। ताज़ा,
+              स्वच्छ और प्यार से बना खाना — हर दिन, हर परिवार के लिए।
+            </p>
+            <div class="hca">
+              <a href="tel:07518760454" class="btn bp"
+                >&#128222; अभी कॉल करें</a
+              >
+              <a
+                href="https://wa.me/917518760454"
+                target="_blank"
+                class="btn bw"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="#fff">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                  />
+                </svg>
+                WhatsApp
+              </a>
+              <a
+                href="https://maps.app.goo.gl/fj8vXPGfZT7noVVi6"
+                target="_blank"
+                class="btn bo"
+                >&#128205; रास्ता देखें</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hsc">
+        <span data-lang="en">Scroll</span><span data-lang="hi">नीचे देखें</span>
+      </div>
+    </section>
+
+    <!-- INFO BAR -->
+    <div class="ib">
+      <div class="ibi">
+        <div class="ip">
+          &#8987;
+          <span data-lang="en"
+            ><strong>Open Daily:</strong> 9:00 AM – 11:00 PM</span
+          ><span data-lang="hi"
+            ><strong>रोज़ खुला:</strong> सुबह 9 बजे – रात 11 बजे</span
+          >
+        </div>
+        <div class="ip">
+          &#128205; <span data-lang="en">Baqar Ganj, Fatehpur, UP</span
+          ><span data-lang="hi">बकर गंज, फतेहपुर, UP</span>
+        </div>
+        <div class="ip">
+          &#127807;
+          <span data-lang="en"><strong>100% Pure Vegetarian</strong></span
+          ><span data-lang="hi"><strong>100% शुद्ध शाकाहारी</strong></span>
+        </div>
+        <div class="ip">
+          &#11088; <strong style="color: var(--gl)">4.1&#9733;</strong>
+          <span data-lang="en">on Google</span
+          ><span data-lang="hi">गूगल पर</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="ab" class="sp">
+      <div class="con">
+        <div class="ag">
+          <div class="aiw rv">
+            <img
+              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80"
+              alt="Chauhan Sweets Bakery Restaurant Interior Fatehpur"
+              loading="lazy"
+            />
+            <div class="abf">
+              <span class="nm">168+</span>
+              <span class="lb2"
+                ><span data-lang="en">Happy Reviews</span
+                ><span data-lang="hi">खुश ग्राहक</span></span
+              >
+            </div>
+          </div>
+          <div class="aco rv d2">
+            <div data-lang="en">
+              <h2 class="st">A Trusted Name<br />in Fatehpur</h2>
+              <div class="div l"></div>
+              <p>
+                Chauhan Sweets &amp; Bakery has been serving the people of
+                Fatehpur with wholesome North Indian food, freshly made sweets,
+                and quality bakery items. We take pride in our clean kitchen,
+                consistent taste, and the warm welcome we give every guest.
+              </p>
+              <p>
+                From a quick snack to a hearty family meal or a small birthday
+                celebration, our restaurant is designed to make you feel at
+                home. Every dish is cooked with care using quality ingredients
+                and no compromise on hygiene.
+              </p>
+              <div class="tgs">
+                <span class="tg">&#127807; 100% Veg</span>
+                <span class="tg">&#128106; Family Friendly</span>
+                <span class="tg">&#127874; Birthday Setups</span>
+                <span class="tg">&#9889; Fast Service</span>
+                <span class="tg">&#127978; Dine-In</span>
+              </div>
+            </div>
+            <div data-lang="hi">
+              <h2 class="st">फतेहपुर का<br />भरोसेमंद नाम</h2>
+              <div class="div l"></div>
+              <p>
+                चौहान स्वीट्स एंड बेकरी फतेहपुर के लोगों को स्वादिष्ट नॉर्थ
+                इंडियन खाना, ताज़ी मिठाइयाँ और बेकरी आइटम परोस रही है। हम साफ
+                रसोई, एक जैसे स्वाद और हर मेहमान के गर्मजोशी भरे स्वागत में गर्व
+                महसूस करते हैं।
+              </p>
+              <p>
+                चाहे हल्का नाश्ता हो, पूरा पारिवारिक खाना हो या छोटा बर्थडे
+                सेलिब्रेशन — हमारा रेस्टोरेंट आपको घर जैसा महसूस कराता है।
+              </p>
+              <div class="tgs">
+                <span class="tg">&#127807; 100% वेज</span>
+                <span class="tg">&#128106; परिवार के लिए</span>
+                <span class="tg">&#127874; बर्थडे सेटअप</span>
+                <span class="tg">&#9889; तेज़ सर्विस</span>
+                <span class="tg">&#127978; डाइन-इन</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="mu" class="sp">
+      <div class="con">
+        <div class="rv">
+          <div data-lang="en">
+            <h2 class="st">Our Specialities</h2>
+            <div class="div"></div>
+            <p class="ss">
+              Freshly prepared every day — from classic North Indian meals to
+              crispy snacks and indulgent sweets.
+            </p>
+          </div>
+          <div data-lang="hi">
+            <h2 class="st">हमारी खासियतें</h2>
+            <div class="div"></div>
+            <p class="ss">
+              हर दिन ताज़ा बना खाना — नॉर्थ इंडियन थाली से लेकर स्नैक्स और
+              मिठाइयों तक।
+            </p>
+          </div>
+        </div>
+        <div class="mg">
+          <div class="mc rv">
+            <div class="mci">
+              <img
+                src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=600&q=80"
+                alt="Soya Malai Chaap"
+                loading="lazy"
+              />
+              <div class="mcl">
+                <span data-lang="en">Popular</span
+                ><span data-lang="hi">लोकप्रिय</span>
+              </div>
+              <div class="mcv"></div>
+            </div>
+            <div class="mcb">
+              <h3>
+                <span data-lang="en">Soya Malai Chaap</span
+                ><span data-lang="hi">सोया मलाई चाप</span>
+              </h3>
+              <p>
+                <span data-lang="en"
+                  >Creamy, mildly spiced soya chaap marinated in rich malai
+                  gravy. A house favourite.</span
+                ><span data-lang="hi"
+                  >क्रीमी मलाई ग्रेवी में मैरिनेट किया सोया चाप — हमारे यहाँ का
+                  सबसे पसंदीदा आइटम।</span
+                >
+              </p>
+            </div>
+          </div>
+          <div class="mc rv d1">
+            <div class="mci">
+              <img
+                src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600&q=80"
+                alt="Paneer Handi"
+                loading="lazy"
+              />
+              <div class="mcl">
+                <span data-lang="en">Chef's Pick</span
+                ><span data-lang="hi">शेफ की पसंद</span>
+              </div>
+              <div class="mcv"></div>
+            </div>
+            <div class="mcb">
+              <h3>
+                <span data-lang="en">Paneer Handi</span
+                ><span data-lang="hi">पनीर हांडी</span>
+              </h3>
+              <p>
+                <span data-lang="en"
+                  >Soft cottage cheese in rich aromatic handi-style gravy. Best
+                  with roti or naan.</span
+                ><span data-lang="hi"
+                  >मुलायम पनीर को हांडी में पकी खुशबूदार ग्रेवी के साथ परोसा
+                  जाता है।</span
+                >
+              </p>
+            </div>
+          </div>
+          <div class="mc rv d2">
+            <div class="mci">
+              <img
+                src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600&q=80"
+                alt="North Indian Thali"
+                loading="lazy"
+              />
+              <div class="mcl">
+                <span data-lang="en">Best Value</span
+                ><span data-lang="hi">बेस्ट वैल्यू</span>
+              </div>
+              <div class="mcv"></div>
+            </div>
+            <div class="mcb">
+              <h3>
+                <span data-lang="en">North Indian Thali</span
+                ><span data-lang="hi">नॉर्थ इंडियन थाली</span>
+              </h3>
+              <p>
+                <span data-lang="en"
+                  >Dal, sabzi, roti, rice and more. A complete, wholesome and
+                  satisfying meal.</span
+                ><span data-lang="hi"
+                  >दाल, सब्ज़ी, रोटी, चावल — एक पूरा पोषण भरा खाना।</span
+                >
+              </p>
+            </div>
+          </div>
+          <div class="mc rv d1">
+            <div class="mci">
+              <img
+                src="https://images.unsplash.com/photo-1630383249896-483b8a00b66a?w=600&q=80"
+                alt="Dosa South Indian"
+                loading="lazy"
+              />
+              <div class="mcv"></div>
+            </div>
+            <div class="mcb">
+              <h3>
+                <span data-lang="en">Dosa &amp; South Indian Snacks</span
+                ><span data-lang="hi">डोसा &amp; साउथ इंडियन स्नैक्स</span>
+              </h3>
+              <p>
+                <span data-lang="en"
+                  >Crispy dosa with coconut chutney and sambar. Light, tasty and
+                  perfect any time.</span
+                ><span data-lang="hi"
+                  >कुरकुरा डोसा, नारियल चटनी और सांभर के साथ। हल्का और
+                  स्वादिष्ट।</span
+                >
+              </p>
+            </div>
+          </div>
+          <div class="mc rv d2">
+            <div class="mci">
+              <img
+                src="https://images.unsplash.com/photo-1601303516344-18bb5f5e58fc?w=600&q=80"
+                alt="Indian Sweets Mithai"
+                loading="lazy"
+              />
+              <div class="mcl">
+                <span data-lang="en">Fresh Daily</span
+                ><span data-lang="hi">रोज़ ताज़ा</span>
+              </div>
+              <div class="mcv"></div>
+            </div>
+            <div class="mcb">
+              <h3>
+                <span data-lang="en">Indian Sweets &amp; Mithai</span
+                ><span data-lang="hi">मिठाइयाँ</span>
+              </h3>
+              <p>
+                <span data-lang="en"
+                  >Traditional Indian sweets prepared fresh daily. Perfect for
+                  festivals, gifts and celebrations.</span
+                ><span data-lang="hi"
+                  >हर दिन ताज़ी बनी पारंपरिक मिठाइयाँ — त्यौहार और खुशियों के
+                  लिए।</span
+                >
+              </p>
+            </div>
+          </div>
+          <div class="mc rv d3">
+            <div class="mci">
+              <img
+                src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&q=80"
+                alt="Bakery Items"
+                loading="lazy"
+              />
+              <div class="mcv"></div>
+            </div>
+            <div class="mcb">
+              <h3>
+                <span data-lang="en">Bakery Items</span
+                ><span data-lang="hi">बेकरी आइटम</span>
+              </h3>
+              <p>
+                <span data-lang="en"
+                  >Fresh breads, cakes, pastries made in-house. Great for a
+                  quick bite or gifting.</span
+                ><span data-lang="hi"
+                  >ताज़ा ब्रेड, केक, पेस्ट्री — घर में बने बेकरी आइटम। गिफ्ट के
+                  लिए भी बढ़िया।</span
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="ga" class="sp">
+      <div class="con">
+        <div class="rv">
+          <div data-lang="en">
+            <h2 class="st">Restaurant Gallery</h2>
+            <div class="div"></div>
+            <p class="ss">
+              A glimpse of our ambience, dishes, and memorable moments.
+            </p>
+          </div>
+          <div data-lang="hi">
+            <h2 class="st">रेस्टोरेंट गैलरी</h2>
+            <div class="div"></div>
+            <p class="ss">हमारे माहौल, खाने और यादगार पलों की एक झलक।</p>
+          </div>
+          <p class="gn">* Images are for demonstration purposes only.</p>
+        </div>
+        <div class="gg">
+          <div class="gi rv">
+            <img
+              src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=80"
+              alt="Restaurant dining area"
+              loading="lazy"
+            />
+            <div class="gov">
+              <span data-lang="en">Dining Area</span
+              ><span data-lang="hi">डाइनिंग एरिया</span>
+            </div>
+          </div>
+          <div class="gi rv d1">
+            <img
+              id="paneer-dish"
+              src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=600&q=80"
+              alt="Paneer dish"
+              loading="lazy"
+            />
+            <div class="gov">
+              <span data-lang="en">Paneer Special</span
+              ><span data-lang="hi">पनीर स्पेशल</span>
+            </div>
+          </div>
+          <div class="gi rv d2">
+            <img
+              src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=600&q=80"
+              alt="Indian sweets"
+              loading="lazy"
+            />
+            <div class="gov">
+              <span data-lang="en">Fresh Sweets</span
+              ><span data-lang="hi">ताज़ी मिठाइयाँ</span>
+            </div>
+          </div>
+          <div class="gi rv d1">
+            <img
+              src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80"
+              alt="Food spread"
+              loading="lazy"
+            />
+            <div class="gov">
+              <span data-lang="en">Flavourful Spread</span
+              ><span data-lang="hi">स्वादिष्ट थाली</span>
+            </div>
+          </div>
+          <div class="gi rv d2">
+            <img
+              src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=900&q=80"
+              alt="Birthday celebration"
+              loading="lazy"
+            />
+            <div class="gov">
+              <span data-lang="en">Birthday Celebrations</span
+              ><span data-lang="hi">बर्थडे सेलिब्रेशन</span>
+            </div>
+          </div>
+          <div class="gi rv d3">
+            <img
+              id="paneer-dish"
+              src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=600&q=80"
+              alt="Bakery goodies"
+              loading="lazy"
+            />
+            <div class="gov">
+              <span data-lang="en">Bakery Goodies</span
+              ><span data-lang="hi">बेकरी गुडीज़</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section id="wh" class="sp">
+      <div class="con">
+        <div class="rv">
+          <div data-lang="en">
+            <h2 class="st">Why Choose Us</h2>
+            <div class="div"></div>
+            <p class="ss">
+              Here's what makes Chauhan Sweets &amp; Bakery a trusted choice in
+              Fatehpur.
+            </p>
+          </div>
+          <div data-lang="hi">
+            <h2 class="st">हमें क्यों चुनें</h2>
+            <div class="div"></div>
+            <p class="ss">जानिए क्यों फतेहपुर के लोग हम पर भरोसा करते हैं।</p>
+          </div>
+        </div>
+        <div class="wg">
+          <div class="wc rv">
+            <div class="wi">&#127807;</div>
+            <h3>
+              <span data-lang="en">Pure Vegetarian</span
+              ><span data-lang="hi">शुद्ध शाकाहारी</span>
+            </h3>
+            <p>
+              <span data-lang="en"
+                >We serve 100% vegetarian food, ensuring peace of mind for every
+                family that visits us.</span
+              ><span data-lang="hi"
+                >हम 100% शाकाहारी खाना परोसते हैं — हर परिवार की मन की शांति के
+                लिए।</span
+              >
+            </p>
+          </div>
+          <div class="wc rv d1">
+            <div class="wi">&#10024;</div>
+            <h3>
+              <span data-lang="en">Good Ambience</span
+              ><span data-lang="hi">अच्छा माहौल</span>
+            </h3>
+            <p>
+              <span data-lang="en"
+                >A clean, welcoming space with comfortable seating — perfect for
+                families and friends.</span
+              ><span data-lang="hi"
+                >साफ, आरामदायक और स्वागत भरा माहौल — परिवार और दोस्तों के साथ
+                बेहतरीन।</span
+              >
+            </p>
+          </div>
+          <div class="wc rv d2">
+            <div class="wi">&#9889;</div>
+            <h3>
+              <span data-lang="en">Fast Service</span
+              ><span data-lang="hi">तेज़ सर्विस</span>
+            </h3>
+            <p>
+              <span data-lang="en"
+                >Quick and courteous service so your time is never wasted,
+                whether dining in or taking away.</span
+              ><span data-lang="hi"
+                >आपका समय ज़ाया न हो — इसीलिए हम तेज़ और विनम्र सेवा देते
+                हैं।</span
+              >
+            </p>
+          </div>
+          <div class="wc rv d1">
+            <div class="wi">&#128106;</div>
+            <h3>
+              <span data-lang="en">Family &amp; Kids Friendly</span
+              ><span data-lang="hi">परिवार के लिए</span>
+            </h3>
+            <p>
+              <span data-lang="en"
+                >A warm, safe environment where families with children always
+                feel comfortable and at ease.</span
+              ><span data-lang="hi"
+                >बच्चों और परिवार के लिए सुरक्षित और आरामदायक माहौल।</span
+              >
+            </p>
+          </div>
+          <div class="wc rv d2">
+            <div class="wi">&#11088;</div>
+            <h3>
+              <span data-lang="en">4.1&#9733; Google Rated</span
+              ><span data-lang="hi">4.1&#9733; गूगल रेटिंग</span>
+            </h3>
+            <p>
+              <span data-lang="en"
+                >Trusted by 168+ customers who have shared their positive
+                experience on Google.</span
+              ><span data-lang="hi"
+                >168+ ग्राहकों का भरोसा जो गूगल पर अपना अनुभव शेयर कर चुके
+                हैं।</span
+              >
+            </p>
+          </div>
+          <div class="wc rv d3">
+            <div class="wi">&#127978;</div>
+            <h3>
+              <span data-lang="en">Local &amp; Trusted</span
+              ><span data-lang="hi">स्थानीय &amp; भरोसेमंद</span>
+            </h3>
+            <p>
+              <span data-lang="en"
+                >A well-known name in Fatehpur — serving local families with
+                love and consistency.</span
+              ><span data-lang="hi"
+                >फतेहपुर में एक जाना-पहचाना नाम — प्यार और एकसमान स्वाद के
+                साथ।</span
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BIRTHDAY & PARTY -->
+    <section id="sp" class="sp">
+      <div class="con">
+        <div class="spi">
+          <div class="spim rv">
+            <img
+              src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=800&q=80"
+              alt="Birthday party arrangements Chauhan Sweets Fatehpur"
+              loading="lazy"
+            />
+          </div>
+          <div class="spc rv d2">
+            <div data-lang="en">
+              <h2 class="st">Celebrate With Us</h2>
+              <div class="div l"></div>
+              <p>
+                Planning a birthday or a small family gathering? We offer warm
+                and simple party arrangements to make your celebration
+                memorable.
+              </p>
+              <div class="sff">
+                <div class="sf">
+                  <div class="ck">&#10003;</div>
+                  <p>Birthday setups available on request</p>
+                </div>
+                <div class="sf">
+                  <div class="ck">&#10003;</div>
+                  <p>Suitable for small family parties &amp; get-togethers</p>
+                </div>
+                <div class="sf">
+                  <div class="ck">&#10003;</div>
+                  <p>Custom sweets &amp; bakery items for events</p>
+                </div>
+                <div class="sf">
+                  <div class="ck">&#10003;</div>
+                  <p>Kids-friendly menu options available</p>
+                </div>
+              </div>
+              <a
+                href="https://wa.me/917518760454?text=Hello%2C%20I%20want%20to%20book%20for%20Birthday%20Party%20at%20Chauhan%20Sweets"
+                target="_blank"
+                class="btn bp"
+                >&#127874; Book for Birthday / Party</a
+              >
+            </div>
+            <div data-lang="hi">
+              <h2 class="st">हमारे साथ मनाएं खुशियाँ</h2>
+              <div class="div l"></div>
+              <p>
+                बर्थडे या छोटी पारिवारिक पार्टी प्लान कर रहे हैं? हम आपकी
+                खुशियों को यादगार बनाने के लिए सरल और गर्मजोशी भरे अरेंजमेंट
+                करते हैं।
+              </p>
+              <div class="sff">
+                <div class="sf">
+                  <div class="ck">&#10003;</div>
+                  <p>रिक्वेस्ट पर बर्थडे सेटअप उपलब्ध</p>
+                </div>
+                <div class="sf">
+                  <div class="ck">&#10003;</div>
+                  <p>छोटी फैमिली पार्टी &amp; गेट-टुगेदर के लिए उचित</p>
+                </div>
+                <div class="sf">
+                  <div class="ck">&#10003;</div>
+                  <p>इवेंट के लिए कस्टम मिठाइयाँ &amp; बेकरी आइटम</p>
+                </div>
+                <div class="sf">
+                  <div class="ck">&#10003;</div>
+                  <p>बच्चों के लिए खास मेन्यू ऑप्शन</p>
+                </div>
+              </div>
+              <a
+                href="https://wa.me/917518760454?text=नमस्ते%2C%20मैं%20बर्थडे%20पार्टी%20बुक%20करना%20चाहता%20हूँ"
+                target="_blank"
+                class="btn bp"
+                >&#127874; बर्थडे / पार्टी बुक करें</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="co" class="sp">
+      <div class="con">
+        <div class="rv">
+          <div data-lang="en">
+            <h2 class="st">Visit Us or Get in Touch</h2>
+            <div class="div"></div>
+            <p class="ss">
+              We'd love to hear from you. Stop by for a meal or drop us a
+              message.
+            </p>
+          </div>
+          <div data-lang="hi">
+            <h2 class="st">आएं या संपर्क करें</h2>
+            <div class="div"></div>
+            <p class="ss">हमसे मिलिए, खाना खाइए या बस एक मैसेज करिए।</p>
+          </div>
+        </div>
+        <div class="cgr">
+          <!-- Info Card -->
+          <div class="ci rv">
+            <div data-lang="en"><h3>Restaurant Information</h3></div>
+            <div data-lang="hi"><h3>रेस्टोरेंट की जानकारी</h3></div>
+            <div class="iin">
+              <div class="iico">&#128205;</div>
+              <div class="iit">
+                <strong
+                  ><span data-lang="en">Address</span
+                  ><span data-lang="hi">पता</span></strong
+                >
+                <span
+                  >WRM8+7PH, Baqar Ganj, Vaqeer Ganj,<br />Fatehpur, Uttar
+                  Pradesh – 212601</span
+                >
+              </div>
+            </div>
+            <div class="iin">
+              <div class="iico">&#128222;</div>
+              <div class="iit">
+                <strong
+                  ><span data-lang="en">Phone</span
+                  ><span data-lang="hi">फोन</span></strong
+                >
+                <span>075187 60454</span>
+              </div>
+            </div>
+            <div class="iin">
+              <div class="iico">&#8987;</div>
+              <div class="iit">
+                <strong
+                  ><span data-lang="en">Working Hours</span
+                  ><span data-lang="hi">खुलने का समय</span></strong
+                >
+                <span
+                  ><span data-lang="en"
+                    >Open Daily &middot; 9:00 AM – 11:00 PM</span
+                  ><span data-lang="hi"
+                    >रोज़ खुला &middot; सुबह 9 बजे – रात 11 बजे</span
+                  ></span
+                >
+              </div>
+            </div>
+            <div class="iin">
+              <div class="iico">&#127807;</div>
+              <div class="iit">
+                <strong
+                  ><span data-lang="en">Cuisine Type</span
+                  ><span data-lang="hi">खाने का प्रकार</span></strong
+                >
+                <span
+                  ><span data-lang="en"
+                    >North Indian &middot; Sweets &middot; Bakery &middot; South
+                    Indian Snacks</span
+                  ><span data-lang="hi"
+                    >नॉर्थ इंडियन &middot; मिठाई &middot; बेकरी &middot; साउथ
+                    इंडियन</span
+                  ></span
+                >
+              </div>
+            </div>
+            <div class="cbs">
+              <a href="tel:07518760454" class="btn bp"
+                >&#128222; <span data-lang="en">Call Now</span
+                ><span data-lang="hi">कॉल करें</span></a
+              >
+              <a
+                href="https://wa.me/917518760454"
+                target="_blank"
+                class="btn bw"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#fff">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                  />
+                </svg>
+                WhatsApp
+              </a>
+              <a
+                href="https://maps.app.goo.gl/fj8vXPGfZT7noVVi6"
+                target="_blank"
+                class="btn bo"
+                style="border-color: rgba(155, 28, 28, 0.4); color: var(--cr)"
+                >&#128205; <span data-lang="en">Directions</span
+                ><span data-lang="hi">रास्ता</span></a
+              >
+            </div>
+          </div>
+          <!-- Contact Form -->
+          <div class="cf rv d2">
+            <div data-lang="en"><h3>Send a Message</h3></div>
+            <div data-lang="hi"><h3>संदेश भेजें</h3></div>
+            <form onsubmit="submitForm(event)">
+              <div class="fg">
+                <label
+                  ><span data-lang="en">Your Name</span
+                  ><span data-lang="hi">आपका नाम</span></label
+                >
+                <input type="text" placeholder="Enter your name" required />
+              </div>
+              <div class="fg">
+                <label
+                  ><span data-lang="en">Phone Number</span
+                  ><span data-lang="hi">फोन नंबर</span></label
+                >
+                <input type="tel" placeholder="Enter your phone number" />
+              </div>
+              <div class="fg">
+                <label
+                  ><span data-lang="en">Message</span
+                  ><span data-lang="hi">संदेश</span></label
+                >
+                <textarea
+                  placeholder="Write your message or query here..."
+                ></textarea>
+              </div>
+              <button
+                type="submit"
+                class="btn bp"
+                style="width: 100%; justify-content: center"
+              >
+                <span data-lang="en">&#10003; Send Message</span>
+                <span data-lang="hi">&#10003; संदेश भेजें</span>
+              </button>
+            </form>
+            <div class="fs" id="fsuc">
+              <span data-lang="en"
+                >&#10003; Thank you! We'll get back to you soon.</span
+              >
+              <span data-lang="hi"
+                >&#10003; धन्यवाद! हम जल्द संपर्क करेंगे।</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP -->
+    <div class="ms">
+      <div class="con">
+        <p
+          style="
+            text-align: center;
+            color: var(--tl);
+            font-size: 0.9rem;
+            margin-bottom: 24px;
+          "
+        >
+          <span data-lang="en">&#128205; Find us on Google Maps</span>
+          <span data-lang="hi">&#128205; गूगल मैप पर हमें ढूंढें</span>
+        </p>
+        <div class="mw">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3582.0!2d80.8167!3d25.9310!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399b0e5550bfffff%3A0x1!2sChauhan+Sweets+%26+Bakery%2C+Fatehpur%2C+UP!5e0!3m2!1sen!2sin!4v1"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Chauhan Sweets and Bakery Location Fatehpur"
+          >
+          </iframe>
+        </div>
+        <div style="text-align: center; margin-top: 20px">
+          <a
+            href="https://maps.app.goo.gl/fj8vXPGfZT7noVVi6"
+            target="_blank"
+            class="btn bp"
+            style="display: inline-flex"
+          >
+            &#128205; <span data-lang="en">Open in Google Maps</span
+            ><span data-lang="hi">गूगल मैप में खोलें</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="con">
+        <div class="fgr">
+          <div class="fb">
+            <span class="fn">Chauhan Sweets &amp; Bakery</span>
+            <p>
+              North Indian Restaurant, Sweet Shop &amp; Bakery<br />Baqar Ganj,
+              Fatehpur, Uttar Pradesh – 212601
+            </p>
+            <p style="margin-top: 8px">
+              &#128222; 075187 60454 &nbsp;|&nbsp; &#8987; 9 AM – 11 PM Daily
+            </p>
+            <div class="sk">
+              <span class="kw">Best Restaurant in Fatehpur</span>
+              <span class="kw">North Indian Restaurant Fatehpur</span>
+              <span class="kw">Vegetarian Restaurant Near Me</span>
+              <span class="kw">Sweets Shop in Fatehpur</span>
+              <span class="kw">Bakery Fatehpur UP</span>
+            </div>
+          </div>
+          <div class="fc">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#hm">Home</a></li>
+              <li><a href="#mu">Our Menu</a></li>
+              <li><a href="#ga">Gallery</a></li>
+              <li><a href="#ab">About Us</a></li>
+              <li><a href="#co">Contact Us</a></li>
+              <li>
+                <a href="https://wa.me/917518760454" target="_blank"
+                  >Book a Table</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="fc">
+            <h4>Contact Info</h4>
+            <ul>
+              <li><span>&#128205; Baqar Ganj, Fatehpur UP – 212601</span></li>
+              <li><span>&#128222; 075187 60454</span></li>
+              <li><span>&#8987; Open Daily: 9 AM – 11 PM</span></li>
+              <li><span>&#127807; 100% Pure Vegetarian</span></li>
+              <li><span>&#11088; 4.1★ on Google (168+ reviews)</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="fb2">
+          <p>
+            &copy; 2025 Chauhan Sweets &amp; Bakery, Fatehpur, UP. All rights
+            reserved.
+          </p>
+          <div class="rb">
+            &#11088; 4.1 Google Rating &nbsp;|&nbsp; 168+ Reviews
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Language Toggle
+      function setLang(lang) {
+        if (lang === "hi") {
+          document.body.classList.add("lh");
+          document.getElementById("bEN").classList.remove("ac");
+          document.getElementById("bHI").classList.add("ac");
+        } else {
+          document.body.classList.remove("lh");
+          document.getElementById("bEN").classList.add("ac");
+          document.getElementById("bHI").classList.remove("ac");
+        }
+      }
+
+      // Mobile Nav
+      function toggleNav() {
+        const nav = document.getElementById("mnav");
+        const btn = document.getElementById("hbtn");
+        nav.classList.toggle("op");
+        btn.classList.toggle("op");
+      }
+      function closeNav() {
+        document.getElementById("mnav").classList.remove("op");
+        document.getElementById("hbtn").classList.remove("op");
+      }
+
+      // Navbar scroll effect
+      window.addEventListener("scroll", () => {
+        document
+          .getElementById("nb")
+          .classList.toggle("sc", window.scrollY > 50);
+      });
+
+      // Scroll Reveal
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) e.target.classList.add("vs");
+          });
+        },
+        { threshold: 0.12 },
+      );
+      document.querySelectorAll(".rv").forEach((el) => observer.observe(el));
+
+      // Form submit (UI only)
+      function submitForm(e) {
+        e.preventDefault();
+        const suc = document.getElementById("fsuc");
+        suc.style.display = "block";
+        e.target.reset();
+        setTimeout(() => {
+          suc.style.display = "none";
+        }, 5000);
+      }
+
+      // Close mobile nav on outside click
+      document.addEventListener("click", function (e) {
+        const nav = document.getElementById("mnav");
+        const btn = document.getElementById("hbtn");
+        if (
+          nav.classList.contains("op") &&
+          !nav.contains(e.target) &&
+          !btn.contains(e.target)
+        ) {
+          closeNav();
+        }
+      });
+    </script>
+  </body>
+</html>
